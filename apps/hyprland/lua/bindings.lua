@@ -9,6 +9,7 @@ end
 
 -- Applications
 app("RETURN", "alacritty")
+app("B", "chromium --profile-directory=\"Profile 2\"")
 app("C", "chromium")
 app("D", "noctalia msg panel-toggle launcher")
 app("E", "nautilus")
