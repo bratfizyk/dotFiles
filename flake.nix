@@ -4,7 +4,11 @@
   inputs = {
     nixpkgs.url = "nixpkgs/nixos-unstable";
     #nixpkgs-old.url = "nixpkgs/ebb6e6a83649d4660051436ba2f654e2c63be383";
-    nixos-hardware.url = "github:nixos/nixos-hardware/master";
+    
+    nixos-hardware = {
+      url = "github:nixos/nixos-hardware/master";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     home-manager = {
       url = "github:nix-community/home-manager";
